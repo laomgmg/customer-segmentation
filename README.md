@@ -12,4 +12,4 @@ The repo contains the
 - kmeans.pkl (the trained model)
 - scaler.pkl
 - requirements.txt
-- PMrojectL.ipynb (The notebook, with outputs)
+
